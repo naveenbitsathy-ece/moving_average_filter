@@ -21,8 +21,6 @@ The project integrates MATLAB, embedded C, AXI GPIO, and custom RTL to demonstra
 - [11. Implementation Procedure](#11-implementation-procedure)
 - [12. MATLAB Processing and Verification](#12-matlab-processing-and-verification)
 - [13. Results and Analysis](#13-results-and-analysis)
-- [14. Troubleshooting](#14-troubleshooting)
-- [15. Filter Hardware Performance Analysis](#15-filter-hardware-performance-analysis)
 - [16. Applications](#16-applications)
 - [17. Future Improvements](#17-future-improvements)
 - [18. Author](#18-author)
@@ -603,7 +601,11 @@ Moving-average filters are useful in:
 
 ---
 
+<<<<<<< HEAD
 ## 16.Filter Hardware Performance Analysis
+=======
+## FIR Filter Hardware Performance Analysis
+>>>>>>> 0a10b4f (new)
 
 This section presents the FPGA implementation results for 16-bit FIR filters with 4, 8, and 12 taps. The comparison evaluates hardware resource utilization, timing performance, estimated on-chip power, and routing complexity.
 
@@ -637,9 +639,15 @@ Potential optimization approaches include pipelining the arithmetic operations, 
 
 ### Conclusion
 
+<<<<<<< HEAD
 Increasing the filter length increases hardware resource utilization and routing complexity. The 4-tap configuration provides the largest timing margin and lowest LUT usage among the tested configurations, while the 12-tap configuration requires additional timing optimization.
 
 These results demonstrate the trade-off between filter length, hardware cost, and timing performance in FPGA-based digital signal processing.
+=======
+Increasing the FIR filter length increases hardware resource utilization and routing complexity. The 4-tap configuration provides the largest timing margin and lowest LUT usage among the tested configurations, while the 12-tap configuration requires additional timing optimization.
+
+These results demonstrate the trade-off between FIR filter length, hardware cost, and timing performance in FPGA-based digital signal processing.
+>>>>>>> 0a10b4f (new)
 
 *Note: All measurements are specific to the tested implementation. For a fair comparison, use consistent FPGA device settings, clock constraints, implementation settings, and power-analysis assumptions.*
 
