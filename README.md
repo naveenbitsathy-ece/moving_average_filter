@@ -639,17 +639,14 @@ Potential optimization approaches include pipelining the arithmetic operations, 
 
 ### Conclusion
 
-<<<<<<< HEAD
+
 Increasing the filter length increases hardware resource utilization and routing complexity. The 4-tap configuration provides the largest timing margin and lowest LUT usage among the tested configurations, while the 12-tap configuration requires additional timing optimization.
 
 These results demonstrate the trade-off between filter length, hardware cost, and timing performance in FPGA-based digital signal processing.
-=======
+
 Increasing the FIR filter length increases hardware resource utilization and routing complexity. The 4-tap configuration provides the largest timing margin and lowest LUT usage among the tested configurations, while the 12-tap configuration requires additional timing optimization.
 
 These results demonstrate the trade-off between FIR filter length, hardware cost, and timing performance in FPGA-based digital signal processing.
->>>>>>> 0a10b4f (new)
-
-*Note: All measurements are specific to the tested implementation. For a fair comparison, use consistent FPGA device settings, clock constraints, implementation settings, and power-analysis assumptions.*
 
 
 ## 17. Future Improvements
@@ -672,10 +669,4 @@ These results demonstrate the trade-off between FIR filter length, hardware cost
 ### Project Summary
 
 This project demonstrates the integration of MATLAB-based DSP analysis, embedded C software, UART communication, AXI GPIO, and Verilog RTL on a Zynq-7000 FPGA platform. It provides a practical workflow for validating a hardware DSP implementation against a software reference.
-
-
-
-
-
-[![Architecture diagram of naveenbitsathy-ece/moving_average_filter](https://gitdiagram.com/naveenbitsathy-ece/moving_average_filter/diagram.png)](https://gitdiagram.com/naveenbitsathy-ece/moving_average_filter?utm_source=readme&utm_medium=picture)
 
