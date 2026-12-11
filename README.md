@@ -673,3 +673,9 @@ These results demonstrate the trade-off between FIR filter length, hardware cost
 
 This project demonstrates the integration of MATLAB-based DSP analysis, embedded C software, UART communication, AXI GPIO, and Verilog RTL on a Zynq-7000 FPGA platform. It provides a practical workflow for validating a hardware DSP implementation against a software reference.
 
+
+
+
+
+[![Architecture diagram of naveenbitsathy-ece/moving_average_filter](https://gitdiagram.com/naveenbitsathy-ece/moving_average_filter/diagram.png)](https://gitdiagram.com/naveenbitsathy-ece/moving_average_filter?utm_source=readme&utm_medium=picture)
+
