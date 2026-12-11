@@ -599,13 +599,9 @@ Moving-average filters are useful in:
 - FPGA-based signal-processing pipelines.
 - Hardware/software co-design education.
 
----
 
-<<<<<<< HEAD
+
 ## 16.Filter Hardware Performance Analysis
-=======
-## FIR Filter Hardware Performance Analysis
->>>>>>> 0a10b4f (new)
 
 This section presents the FPGA implementation results for 16-bit FIR filters with 4, 8, and 12 taps. The comparison evaluates hardware resource utilization, timing performance, estimated on-chip power, and routing complexity.
 
